@@ -28,7 +28,7 @@ export default function Footer() {
             </p>
             <div className="mt-6 flex items-center gap-4">
               <a
-                href="https://wa.me/917993976742?text=Hello%2C%20I%20am%20interested%20in%20interior%20design%20services"
+                href="https://wa.me/919059137454?text=Hello%2C%20I%20am%20interested%20in%20interior%20design%20services"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 bg-[#25d366] text-white text-sm font-medium px-4 py-2.5 hover:bg-[#20bc5a] transition-colors"
@@ -70,8 +70,8 @@ export default function Footer() {
             <ul className="space-y-4 text-sm text-[#a09890]">
               <li className="flex items-start gap-3">
                 <Phone size={15} className="mt-0.5 flex-shrink-0 text-[#c4a46b]" />
-                <a href="tel:+917993976742" className="hover:text-white transition-colors">
-                  +91 79939 76742
+                <a href="tel:+919059137454" className="hover:text-white transition-colors">
+                  +91 90591 37454
                 </a>
               </li>
               <li className="flex items-start gap-3">

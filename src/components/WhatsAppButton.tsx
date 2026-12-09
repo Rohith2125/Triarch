@@ -9,7 +9,7 @@ export default function WhatsAppButton() {
   return (
     <a
       id="whatsapp-floating-btn"
-      href="https://wa.me/917993976742?text=Hello%2C%20I%20am%20interested%20in%20interior%20design%20services%20for%20my%20home%20in%20Hyderabad"
+      href="https://wa.me/919059137454?text=Hello%2C%20I%20am%20interested%20in%20interior%20design%20services%20for%20my%20home%20in%20Hyderabad"
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with Triarch Interiors on WhatsApp"

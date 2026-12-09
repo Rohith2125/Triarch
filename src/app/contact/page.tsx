@@ -34,7 +34,10 @@ export default function ContactPage() {
                 <div>
                   <p className="text-xs text-[#8a8178] uppercase tracking-wider mb-1">Phone</p>
                   <a href="tel:+917993976742" className="text-[#1a1a1a] font-medium hover:text-[#c4a46b] transition-colors">
-                    +91 79939 76742
+                    +91 90591 37454
+                  </a>
+                  <a href="tel:+917993976742" className="text-[#1a1a1a] font-medium hover:text-[#c4a46b] transition-colors">
+                    +91 84640 61220
                   </a>
                 </div>
               </div>
