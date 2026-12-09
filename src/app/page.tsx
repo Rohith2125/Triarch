@@ -315,7 +315,7 @@ export default function HomePage() {
               Book a Consultation
             </Link>
             <a
-              href="https://wa.me/917993976742?text=Hello%2C%20I%20am%20interested%20in%20interior%20design%20services"
+              href="https://wa.me/919059137454?text=Hello%2C%20I%20am%20interested%20in%20interior%20design%20services"
               target="_blank"
               rel="noopener noreferrer"
               id="home-whatsapp-cta"
