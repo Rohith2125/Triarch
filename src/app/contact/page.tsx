@@ -31,7 +31,7 @@ export default function ContactPage() {
                 <div className="w-10 h-10 bg-[#f5f0e8] flex items-center justify-center flex-shrink-0">
                   <Phone size={18} className="text-[#c4a46b]" />
                 </div>
-                <div>
+                {/* <div>
                   <p className="text-xs text-[#8a8178] uppercase tracking-wider mb-1">Phone</p>
                   <a href="tel:+917993976742" className="text-[#1a1a1a] font-medium hover:text-[#c4a46b] transition-colors">
                     +91 90591 37454
@@ -39,7 +39,28 @@ export default function ContactPage() {
                   <a href="tel:+917993976742" className="text-[#1a1a1a] font-medium hover:text-[#c4a46b] transition-colors">
                     +91 84640 61220
                   </a>
-                </div>
+                </div> */}
+                <div>
+  <p className="text-xs text-[#8a8178] uppercase tracking-wider mb-1">
+    Phone
+  </p>
+
+  <div className="flex flex-col gap-1">
+    <a
+      href="tel:+919059137454"
+      className="text-[#1a1a1a] font-medium hover:text-[#c4a46b] transition-colors"
+    >
+      +91 90591 37454
+    </a>
+
+    <a
+      href="tel:+918464061220"
+      className="text-[#1a1a1a] font-medium hover:text-[#c4a46b] transition-colors"
+    >
+      +91 84640 61220
+    </a>
+  </div>
+</div>
               </div>
 
               <div className="flex items-start gap-4">
@@ -49,7 +70,7 @@ export default function ContactPage() {
                 <div>
                   <p className="text-xs text-[#8a8178] uppercase tracking-wider mb-1">WhatsApp</p>
                   <a
-                    href="https://wa.me/917993976742?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20interior%20design%20services"
+                    href="https://wa.me/919059137454?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20interior%20design%20services"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-[#1a1a1a] font-medium hover:text-[#c4a46b] transition-colors"
